@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090B">
+  <meta name="description" content="Faate - Peripherals, PC specs & in-game settings.">
+  <title>Faate - Setup & Peripherals</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Cpath d='M32 12l5.7 12.2 13.3 1.6-9.8 9.2 2.6 13.1L32 41.6 20.2 48.1l2.6-13.1L13 25.8l13.3-1.6L32 12Z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-setup" data-page="setup">
+  <div class="setup-shell">
+    <header class="setup-topbar">
+      <a href="index.html" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5M11 18l-6-6 6-6"/>
+        </svg>
+        <span id="back-link-label">Back</span>
+      </a>
+
+      <div id="lang-toggle" class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+    </header>
+
+    <div class="setup-grid">
+      <!-- Left Column: Sticky Profile Card -->
+      <aside class="profile-card" aria-label="Profile">
+        <div class="profile-card__avatar-wrap">
+          <div id="profile-avatar" class="avatar-frame" aria-label="Profile avatar"></div>
+        </div>
+
+        <div class="profile-card__meta">
+          <h1 id="profile-title" class="brand-title">Faate</h1>
+          <div id="profile-location" class="profile-location"></div>
+          <p id="profile-bio" class="profile-bio"></p>
+        </div>
+
+        <nav id="profile-socials" class="social-row" aria-label="Social links"></nav>
+      </aside>
+
+      <!-- Right Column: Main Tabbed Content -->
+      <main class="setup-main">
+        <div class="tabs-nav" role="tablist" aria-label="Setup sections">
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-peripherals"
+            data-tab="peripherals"
+            aria-controls="panel-peripherals"
+            aria-selected="true"
+          >
+            Peripherals
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-specs"
+            data-tab="specs"
+            aria-controls="panel-specs"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            PC Specs
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-settings"
+            data-tab="settings"
+            aria-controls="panel-settings"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Settings
+          </button>
+          <a
+            href="mousepads.html"
+            class="tab-btn tab-btn--link"
+            id="tab-mousepads"
+          >
+            Mousepad Tierlist
+          </a>
+        </div>
+
+        <!-- Tab Panel: Peripherals -->
+        <section
+          id="panel-peripherals"
+          class="tab-panel is-active"
+          role="tabpanel"
+          aria-labelledby="tab-peripherals"
+          data-panel="peripherals"
+        >
+          <div class="section-heading">
+            <h2 id="title-peripherals" class="section-title">Peripherals</h2>
+            <span id="peripherals-count" class="section-count"></span>
+          </div>
+          <div id="peripherals-grid" class="peripherals-grid"></div>
+        </section>
+
+        <!-- Tab Panel: PC Specs -->
+        <section
+          id="panel-specs"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-specs"
+          data-panel="specs"
+          hidden
+        >
+          <div class="section-heading">
+            <h2 id="title-specs" class="section-title">PC Specs</h2>
+            <span id="specs-count" class="section-count"></span>
+          </div>
+          <div id="specs-grid" class="peripherals-grid"></div>
+        </section>
+
+        <!-- Tab Panel: Settings -->
+        <section
+          id="panel-settings"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-settings"
+          data-panel="settings"
+          hidden
+        >
+          <div class="section-heading section-heading--settings">
+            <h2 id="title-settings" class="section-title">Settings</h2>
+            <div id="settings-games-nav" class="games-nav" role="tablist" aria-label="Game settings"></div>
+          </div>
+          <div id="settings-subtabs" class="settings-subtabs" role="tablist" aria-label="Settings category"></div>
+          <div id="settings-groups" class="settings-groups"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
