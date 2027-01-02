@@ -1898,10 +1898,14 @@
     function renderAll() {
       translateSetupStaticLabels();
       renderAvatar(document.getElementById("profile-avatar"), profile);
-      renderBrandTitle(document.getElementById("profile-title"), profile);
+      const titleEl = document.getElementById("profile-title");
+      renderBrandTitle(titleEl, profile);
+      if (titleEl) {
+        titleEl.appendChild(el("span", "brand-tag", " - Portfolio"));
+      }
       renderLocation(document.getElementById("profile-location"), profile);
       renderBio(document.getElementById("profile-bio"), profile);
-      renderSocials(document.getElementById("profile-socials"), DATA.socials);
+      renderSocials(document.getElementById("profile-socials"), DATA.socials, { showLabels: true });
       renderFooter(profile);
 
       renderPeripherals();

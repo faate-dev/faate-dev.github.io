@@ -33,7 +33,7 @@ window.SITE_DATA = {
     // Short tagline shown below location (leave "" to hide)
     bio: "",
     // Place your avatar in assets/avatar.webp and banner in assets/header.webp
-    avatar: "assets/avatar.webp",
+    avatar: "assets/avatar.webp?v=3",
     headerImage: "assets/header.webp",
     footerText: ""
   },
@@ -162,6 +162,13 @@ window.SITE_DATA = {
       url: ""
     },
     {
+      category: "Headset",
+      name: "Fifine H9 Black",
+      image: "assets/headset.webp",
+      icon: "headset",
+      url: ""
+    },
+    {
       category: "Microphone",
       name: "Fifine K669D",
       image: "assets/microphone.webp",
@@ -234,7 +241,7 @@ window.SITE_DATA = {
       category: "Cooling",
       name: "DeepCool AK400 Plus",
       detail: "Air Cooler",
-      image: "assets/specs/cooling.webp",
+      image: "assets/specs/cooling.webp?v=2",
       icon: "cooling",
       url: ""
     },
@@ -242,7 +249,7 @@ window.SITE_DATA = {
       category: "Case",
       name: "Mancer Goblin V1 Black",
       detail: "Micro-ATX",
-      image: "assets/specs/case.webp",
+      image: "assets/specs/case.webp?v=3",
       icon: "case",
       url: ""
     },
